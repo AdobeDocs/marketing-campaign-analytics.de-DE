@@ -36,9 +36,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c75532d37a87f39cb61eabd58333b39895cf3a69
+source-git-commit: 1bd2c11ec0744af06004969d95344e421b7884bc
 workflow-type: tm+mt
-source-wordcount: '1329'
+source-wordcount: '1345'
 ht-degree: 0%
 ---
 # Modelle - Übersicht
@@ -78,20 +78,22 @@ Mithilfe der vollständigen funnel-Modellierung können Sie einen oberen und ein
 * Beispiele für obere funnel-KPIs sind Newsletter-Anmeldungen und andere Metriken zur Markenwahrnehmung.
 * Beispiele für niedrigere funnel-Metriken sind typische Konversionsmetriken wie Umsatz und Bestellungen.
 
-In einem konversionsfokussierten MMM-Modell werden die Taktiken der oberen funnel oft weniger gut bewertet. Die vollständige funnel-Modellierung hilft Ihnen Folgendes zu verstehen:
+In einem konversionsfokussierten MMM-Modell werden die Taktiken des Upper funnel oft weniger gutgeschrieben. Die vollständige funnel-Modellierung hilft Ihnen Folgendes zu verstehen:
 
 * Welche Medien- und Marketing-Taktiken zum funnel-Oberziel beigetragen haben.
 * Welche Medien- und Marketing-Taktiken haben indirekt zum Ziel der Konversion beigetragen? Die höheren funnel-Modellgewichte sind ein Input für das niedrigere funnel-Modell, um gegebenenfalls den Medien- und Marketing-Taktiken mehr Gewicht zu verleihen.
 
+Sie konfigurieren eine vollständige funnel-Modellierung, wenn Sie [ein Modell erstellen](#build-models).
+
 ## Erstellen von Modellen
 
-Verwenden Sie zum Erstellen eines Modells den Schritt-für-Schritt-Konfigurationsablauf für Marketing Campaign Analytics-Modelle, der bei der Auswahl von **[!UICONTROL Open model canvas]** verfügbar ist. Weitere [&#x200B; finden Sie unter &#x200B;](build.md) von Modellen .
+Verwenden Sie zum Erstellen eines Modells den Schritt-für-Schritt-Konfigurationsfluss des Marketing Campaign Analytics-Modells, der bei der Auswahl von **[!UICONTROL Open model canvas]** verfügbar ist. Weitere Informationen finden Sie unter [Modelle erstellen](build.md).
 
 ## Modelle verwalten
 
 So zeigen Sie eine Tabelle Ihrer aktuellen Modelle in der Benutzeroberfläche von Marketing Campaign Analytics an:
 
-1. Wählen Sie ![FileDataS2](/help/assets/icons2/FileData.svg)-**[!UICONTROL Models]** in der linken Leiste aus.
+1. Wählen Sie ![FileDataS2](/help/assets/icons2/FileData.svg) **[!UICONTROL Models]** in der linken Leiste aus.
 
 1. Eine Tabelle der aktuellen Modelle wird angezeigt.
 
@@ -99,26 +101,26 @@ So zeigen Sie eine Tabelle Ihrer aktuellen Modelle in der Benutzeroberfläche vo
 
    | Spaltenname | Details |
    |---|---|
-   | **[!UICONTROL Name]** | Name des Modells. Wenn ein Modell für die vollständige funnel-Modellierung aktiviert ist, wird die [!BADGE &#x200B; „Vollständige funnel&quot; &#x200B;]{type=Informative}. |
+   | **[!UICONTROL Name]** | Name des Modells. Wenn ein Modell für die vollständige funnel-Modellierung aktiviert ist, wird ein [!BADGE Bage für vollständige funnel]{type=Informative} angezeigt. |
    | **[!UICONTROL Description]** | Beschreibung des Modells |
    | **[!UICONTROL Conversion event]** | Die für das Modell ausgewählte Konvertierung. |
    | **[!UICONTROL Run frequency]** | Die Lauffrequenz des Trainings des Modells. |
    | **[!UICONTROL Last run]** | Datum und Uhrzeit des letzten Trainings des Modells. |
    | **[!UICONTROL Status]** | Der Status des Modells. |
 
-   Um die Tabelle in einer beliebigen Spalte in aufsteigender ![ArrowMoveUpS2](/help/assets/icons2/ArrowMoveUp.svg) oder absteigender Reihenfolge ![ArrowMoveDownS2](/help/assets/icons2/ArrowMoveDown.svg) zu sortieren, klicken Sie auf den Titel der Spalte.
+   Um die Tabelle nach einer beliebigen Spalte in aufsteigender ![ArrowMoveUpS2](/help/assets/icons2/ArrowMoveUp.svg)- oder absteigender ![ArrowMoveDownS2](/help/assets/icons2/ArrowMoveDown.svg)-Reihenfolge zu sortieren, klicken Sie auf den Titel der Spalte.
 
-   Um die **[!UICONTROL Name]** Spalte zu sortieren oder zu skalieren, wählen Sie **[!UICONTROL Name]** ChevronDown![&#x200B; aus](/help/assets/icons/ChevronDown.svg). Wählen Sie im Kontextmenü **[!UICONTROL Sort ascending]**, **[!UICONTROL Sort descending]** oder **[!UICONTROL Resize column]** aus. Um die Größe der **[!UICONTROL Name]** Spalte zu ändern, bewegen Sie den Mauszeiger über das Spaltentrennzeichen.
+   Um die Spalte **[!UICONTROL Name]** zu sortieren oder ihre Größe zu ändern, wählen Sie **[!UICONTROL Name]** ![ChevronDown](/help/assets/icons/ChevronDown.svg) aus. Wählen Sie im Kontextmenü **[!UICONTROL Sort ascending]**, **[!UICONTROL Sort descending]** oder **[!UICONTROL Resize column]** aus. Um die Größe der Spalte **[!UICONTROL Name]** zu ändern, bewegen Sie den Mauszeiger über das Spaltentrennzeichen.
 
    Der gemeldete Status des Modells hängt davon ab, wo sich ein Modell innerhalb seines Lebenszyklus befindet. Ob beispielsweise ein Modell erstellt, erfolgreich (neu) trainiert wurde oder nicht oder ob die Bewertung erfolgreich (neu) erstellt wurde oder nicht.
 
    In der folgenden Tabelle:
 
-   * ![Häkchen](/help/assets/icons/Checkmark.svg) - zeigt eine erfolgreiche Ausführung eines Schritts im Modelllebenszyklus an.
-   * ![Uhr](/help/assets/icons/Clock.svg) - zeigt die aktuelle Ausführung eines Schritts im Modelllebenszyklus an.
+   * ![Häkchen](/help/assets/icons/Checkmark.svg) - zeigt die erfolgreiche Ausführung eines Schritts im Modell-Lebenszyklus an.
+   * ![Uhr](/help/assets/icons/Clock.svg) - gibt an, dass aktuell ein Schritt im Modelllebenszyklus ausgeführt wird.
    * ![Schließen](/help/assets/icons/Close.svg) - zeigt eine fehlgeschlagene Ausführung eines Schritts im Modelllebenszyklus an.
 
-   | Status | [Build](/help/models/build.md) | [Zug](/help/models/train-score.md#train) | [Ergebnis](/help/models/train-score.md#score) | [Umschulen](/help/models/train-score.md#train) | [Rescore](/help/models/train-score.md#score) |
+   | Status | [Build](/help/models/build.md) | [Zug](/help/models/train-score.md#train) | [Ergebnis](/help/models/train-score.md#score) | [Neu trainieren](/help/models/train-score.md#train) | [Bewertung](/help/models/train-score.md#score) |
    |---|:---:|:---:|:---:|:---:|:---:|
    | In Bearbeitung | ![Häkchen](/help/assets/icons/Checkmark.svg) | | | | |
    | In Bearbeitung | ![Häkchen](/help/assets/icons/Checkmark.svg) | ![Uhr](/help/assets/icons/Clock.svg) | | | |
@@ -136,7 +138,7 @@ So zeigen Sie eine Tabelle Ihrer aktuellen Modelle in der Benutzeroberfläche vo
 
    {style="table-layout:fixed"}
 
-1. Um die für die Liste angezeigten Spalten zu ändern, wählen Sie ![Spalteneinstellungen](/help/assets/icons/ColumnSetting.svg) aus und schalten Sie die Spalten ein ![Aktivieren](/help/assets/icons/Checkmark.svg) oder aus.
+1. Um die für die Liste angezeigten Spalten zu ändern, wählen Sie ![Spalteneinstellungen](/help/assets/icons/ColumnSetting.svg) aus und schalten Sie die Spalten bei ![Aktivieren](/help/assets/icons/Checkmark.svg) oder Aus um.
 
 Sie können die folgenden Aktionen für ein bestimmtes Modell ausführen.
 
@@ -146,16 +148,16 @@ Die Funktion Modelleinblicke ist nur für erfolgreich trainierte und bewertete M
 
 So zeigen Sie die Insights eines Modells an:
 
-1. Wählen Sie ![FileData](/help/assets/icons/FileData.svg)-**[!UICONTROL Models]** in der linken Leiste aus.
+1. Wählen Sie ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]** in der linken Leiste aus.
 1. Wählen Sie den Modellnamen.
 
-Sie werden zu &quot;[&#x200B; Insights“ &#x200B;](insights.md).
+Sie werden zu [Modelleinblicke](insights.md) umgeleitet.
 
 ### Details anzeigen
 
 So zeigen Sie weitere Details zu einem Modell an:
 
-1. Wählen Sie ![FileData](/help/assets/icons/FileData.svg)-**[!UICONTROL Models]** in der linken Leiste aus.
+1. Wählen Sie ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]** in der linken Leiste aus.
 
 1. Wählen Sie ![Info](/help/assets/icons/Info.svg) für ein Modell aus, um ein Popup mit Details wie **[!UICONTROL Description]**, **[!UICONTROL Run frequency]**, **[!UICONTROL Last run status]**, **[!UICONTROL Spend share]** und mehr anzuzeigen.
 
@@ -166,45 +168,45 @@ So zeigen Sie weitere Details zu einem Modell an:
 
 Sie können ein Modell schnell duplizieren.
 
-1. Wählen Sie ![FileData](/help/assets/icons/FileData.svg)-**[!UICONTROL Models]** in der linken Leiste aus.
+1. Wählen Sie ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]** in der linken Leiste aus.
 
-1. Wählen Sie ![Mehr](/help/assets/icons/More.svg) für ein Modell aus und wählen Sie im Kontextmenü **[!UICONTROL Duplicate]** aus.
+1. Wählen Sie ![Mehr](/help/assets/icons/More.svg) für ein Modell und wählen Sie im Kontextmenü **[!UICONTROL Duplicate]** aus.
 
-Sie werden zu den Schritten zum Erstellen eines neuen Modells weitergeleitet, wobei ein vorgeschlagener Name aus dem Namen des ursprünglichen Modells mit **[!UICONTROL (Copy)] (_)_ wird**.
+Sie werden zu den Schritten zum Erstellen eines neuen Modells weitergeleitet, wobei ein vorgeschlagener Name aus dem Namen des ursprünglichen Modells an **[!UICONTROL (Copy)](_n_)** angehängt wird.
 
 ### Bearbeiten
 
 Sie können den Namen, die Beschreibung und den Zeitplan für das Training und die Bewertung eines Modells bearbeiten.
 
-1. Wählen Sie ![FileData](/help/assets/icons/FileData.svg)-**[!UICONTROL Models]** in der linken Leiste aus.
+1. Wählen Sie ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]** in der linken Leiste aus.
 
-1. Wählen Sie ![Mehr](/help/assets/icons/More.svg) für ein Modell aus und wählen Sie im Kontextmenü **[!UICONTROL Edit]** aus.
+1. Wählen Sie ![Mehr](/help/assets/icons/More.svg) für ein Modell und wählen Sie im Kontextmenü **[!UICONTROL Edit]** aus.
 
-   Im Dialogfeld **[!UICONTROL Edit model]** :
+   Im Dialogfeld **[!UICONTROL Edit model]**:
 
    ![Modell bearbeiten](../assets/model-edit.png)
 
-   * Geben Sie einen neuen **[!UICONTROL Name]** und eine neue **[!UICONTROL Description]** ein.
+   * Neue **[!UICONTROL Name]** und **[!UICONTROL Description]** eingeben.
 
    * Um die Zeitplanung zu aktivieren, aktivieren Sie **[!UICONTROL Enable schedule model training and scoring]**. Sie können die Planung nur für Modelle aktivieren, die trainiert und bewertet wurden.
 
      1. **[!UICONTROL Scoring frequency]** auswählen:
 
-        * **[!UICONTROL Daily]**: Geben Sie eine gültige Zeit ein (z. B. `10:00 am`) oder verwenden Sie ![Uhr](/help/assets/icons/Clock.svg), um die Zeit festzulegen.
-        * **[!UICONTROL Weekly]**: Wählen Sie einen Wochentag aus und geben Sie eine gültige Zeit ein (z. B. `10:00 am`) oder verwenden Sie ![Uhr](/help/assets/icons/Clock.svg), um die Zeit festzulegen.
-        * **[!UICONTROL Monthly]**: Wählen Sie bei jedem Dropdown-Menü einen Tag des Monats aus und geben Sie eine gültige Zeit ein (z. B. `10:00 am`) oder verwenden Sie ![Uhr](/help/assets/icons/Clock.svg), um die Zeit festzulegen.
+        * **[!UICONTROL Daily]**: Geben Sie eine gültige Zeit ein (z. B. `10:00 am`) oder verwenden Sie ![Uhr](/help/assets/icons/Clock.svg), um die Zeit zu definieren.
+        * **[!UICONTROL Weekly]**: Wählen Sie einen Wochentag aus und geben Sie eine gültige Zeit ein (z. B. `10:00 am`) oder verwenden Sie ![Uhr](/help/assets/icons/Clock.svg), um die Zeit zu definieren.
+        * **[!UICONTROL Monthly]**: Wählen Sie bei jedem Dropdown-Menü einen Tag des Monats aus und geben Sie eine gültige Zeit ein (z. B. `10:00 am`) oder verwenden Sie ![Uhr](/help/assets/icons/Clock.svg), um die Zeit zu definieren.
 
      1. Wählen Sie eine **[!UICONTROL Training frequency]** aus dem Dropdown-Menü aus: **[!UICONTROL Monthly]**, **[!UICONTROL Quarterly]**, **[!UICONTROL Yearly]** oder **[!UICONTROL None]**.
 
-   * Wenn das vollständige funnel-Modell aktiviert ist, wird eine deaktivierte Option Vollständige funnel-Attribution aktivieren angezeigt. Diese Einstellung kann nicht geändert werden.
+   * Wenn das vollständige funnel-Modell aktiviert ist, ist die Option **[!UICONTROL Enable full funnel attribution]** deaktiviert. Sie können die vollständige funnel-Modellierung nicht deaktivieren, sobald die Option für ein Modell aktiviert ist.
 
-   * Um [Bewertungsdaten für Customer Journey Analytics verfügbar zu machen](build.md#customer-journey-analytics) wählen Sie **[!UICONTROL Enable scores for Customer Journey Analytics]** aus.
+   * Um [Bewertungsdaten für Customer Journey Analytics verfügbar zu machen](build.md#customer-journey-analytics), wählen Sie **[!UICONTROL Enable scores for Customer Journey Analytics]** aus.
 
      Sobald die Bewertungen für Customer Journey Analytics aktiviert wurden, können Sie diese Einstellung nur deaktivieren, wenn das Modell gelöscht wird.
 
-   * So aktualisieren Sie die [Berichtsfelder für granulare Insights](/help/models/build.md#granular-insights-reporting-fields) im **[!UICONTROL Granular Insights Reporting Fields]** Abschnitt:
-     1. Wählen Sie ein oder mehrere harmonisierte Felder aus dem **[!UICONTROL _Harmonisierte Felder auswählen_]** unter **[!UICONTROL Includes]** aus. Die ausgewählten harmonisierten Felder werden dem Bedienfeld hinzugefügt.
-     1. Wählen Sie **[!UICONTROL *Harmonisiertes Feld *]**![CrossSize100](/help/assets/icons/CrossSize100.svg) aus, um ein harmonisiertes Feld aus dem Container mit den ausgewählten harmonisierten Feldern zu entfernen.
+   * So aktualisieren Sie die [Berichtsfelder für granulare Insights](/help/models/build.md#granular-insights-reporting-fields) im Abschnitt **[!UICONTROL Granular Insights Reporting Fields]**:
+     1. Wählen Sie ein oder mehrere harmonisierte Felder aus den **[!UICONTROL _harmonisierten Feldern auswählen_]** unter **[!UICONTROL Includes]**. Die ausgewählten harmonisierten Felder werden dem Bedienfeld hinzugefügt.
+     1. **[!UICONTROL *Harmonisiertes Feld auswählen *]**![CrossSize100](/help/assets/icons/CrossSize100.svg), um ein harmonisiertes Feld aus dem Container mit den ausgewählten harmonisierten Feldern zu entfernen.
      1. Wählen Sie **[!UICONTROL Clear all]** aus, um alle ausgewählten harmonisierten Felder zu entfernen.
 
      >[!IMPORTANT]
@@ -216,23 +218,23 @@ Sie können den Namen, die Beschreibung und den Zeitplan für das Training und d
 
 ### trainieren
 
-Trainieren Sie ein Modell neu, wenn Sie neue inkrementelle Marketing- und Faktordaten einbeziehen möchten. Weitere Informationen finden [&#x200B; unter &#x200B;](train-score.md#train) trainieren und bewerten .
+Trainieren Sie ein Modell neu, wenn Sie neue inkrementelle Marketing- und Faktordaten einbeziehen möchten. Weitere Informationen finden Sie unter [Modelle trainieren und bewerten](train-score.md#train).
 
 ### Ergebnis
 
-Sie können ein Modell inkrementell auf der Grundlage neuer Marketing-Daten bewerten oder ein Modell für einen bestimmten Datumsbereich neu bewerten. Weitere Informationen finden [&#x200B; unter &#x200B;](train-score.md#score) trainieren und bewerten .
+Sie können ein Modell inkrementell auf der Grundlage neuer Marketing-Daten bewerten oder ein Modell für einen bestimmten Datumsbereich neu bewerten. Weitere Informationen finden Sie unter [Modelle trainieren und bewerten](train-score.md#score).
 
 ### Modelle löschen
 
 Löschen eines Modells:
 
-1. Wählen Sie ![FileData](/help/assets/icons/FileData.svg)-**[!UICONTROL Models]** in der linken Leiste aus.
-1. Wählen Sie ![Mehr](/help/assets/icons/More.svg) für ein Modell aus und wählen Sie im Kontextmenü **[!UICONTROL Delete]** aus. Wählen Sie alternativ ![&#x200B; blaue Aktionsleiste &#x200B;](/help/assets/icons/Delete.svg)Löschen“ **[!UICONTROL Delete]**.
-1. Wählen Sie **[!UICONTROL Delete]** im Bestätigungsdialogfeld **[!UICONTROL Delete model]** aus, um das Modell zu löschen. Wählen Sie zum Abbrechen **[!UICONTROL Cancel]** aus.
+1. Wählen Sie ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]** in der linken Leiste aus.
+1. Wählen Sie ![Mehr](/help/assets/icons/More.svg) für ein Modell und wählen Sie im Kontextmenü **[!UICONTROL Delete]** aus. Wählen Sie alternativ ![Löschen](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]** in der blauen Aktionsleiste aus.
+1. Wählen Sie **[!UICONTROL Delete]** im Bestätigungsdialogfeld **[!UICONTROL Delete model]** aus, um das Modell zu löschen. **[!UICONTROL Cancel]** zum Abbrechen auswählen.
 
 So löschen Sie mehrere Modelle:
 
 1. Mehrere Modelle auswählen.
-1. Wählen Sie in der blauen Aktionsleiste die Option ![Löschen](/help/assets/icons/Delete.svg) aus, **[!UICONTROL Delete]** die Modelle zu löschen.
-1. Wählen Sie **[!UICONTROL Delete]** im Bestätigungsdialogfeld **[!UICONTROL Delete *x *-Modelle]**, um die Modelle zu löschen. Wählen Sie zum Abbrechen **[!UICONTROL Cancel]**&#x200B;aus.
+1. Wählen Sie in der blauen Aktionsleiste ![Löschen](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]** aus, um die Modelle zu löschen.
+1. Wählen Sie **[!UICONTROL Delete]** im Bestätigungsdialogfeld **[!UICONTROL Delete *x *Modelle]**aus, um die Modelle zu löschen.**[!UICONTROL Cancel]**zum Abbrechen auswählen.
 
