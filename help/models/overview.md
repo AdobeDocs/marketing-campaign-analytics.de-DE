@@ -172,7 +172,7 @@ Sie können ein Modell schnell duplizieren.
 
 1. Wählen Sie ![Mehr](/help/assets/icons/More.svg) für ein Modell und wählen Sie im Kontextmenü **[!UICONTROL Duplicate]** aus.
 
-Sie werden zu den Schritten zum Erstellen eines neuen Modells weitergeleitet, wobei ein vorgeschlagener Name aus dem Namen des ursprünglichen Modells an **[!UICONTROL (Copy)](_n_)** angehängt wird.
+Sie werden zu den Schritten zum Erstellen eines neuen Modells weitergeleitet, wobei ein vorgeschlagener Name aus dem Namen des ursprünglichen Modells an **[!UICONTROL (Copy)] (_n_)** angehängt wird.
 
 ### Bearbeiten
 
@@ -236,5 +236,5 @@ So löschen Sie mehrere Modelle:
 
 1. Mehrere Modelle auswählen.
 1. Wählen Sie in der blauen Aktionsleiste ![Löschen](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]** aus, um die Modelle zu löschen.
-1. Wählen Sie **[!UICONTROL Delete]** im Bestätigungsdialogfeld **[!UICONTROL Delete *x *Modelle]**aus, um die Modelle zu löschen.**[!UICONTROL Cancel]**zum Abbrechen auswählen.
+1. Wählen Sie **[!UICONTROL Delete]** im Bestätigungsdialogfeld **[!UICONTROL Delete *x *Modelle]**&#x200B;aus, um die Modelle zu löschen.**[!UICONTROL Cancel]**&#x200B;zum Abbrechen auswählen.
 
